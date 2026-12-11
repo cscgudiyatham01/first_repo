@@ -1,4 +1,4 @@
-a=23
+a=int(input("Enter a value:"))
 print(a)
 if a>30:
   print("a is greater than 30")
